@@ -49,10 +49,13 @@ Cần Node.js ≥ 18.
 
 ```bash
 npm install
+# Tùy chọn: copy .env.example thành .env rồi điền cấu hình Xem20
 npm test
 npm start
 # → Manifest: http://localhost:7001/manifest.json
 ```
+
+Server tự nạp file `.env` khi khởi động. File `.env` đã được bỏ qua khỏi Git.
 
 Trang chủ addon (xem trạng thái nguồn): http://localhost:7001/
 
