@@ -33,6 +33,7 @@ for (const cfg of enabledProviders()) {
 
 const router = express.Router();
 router.use(hlsRouter);
+router.use(require('./x20-media'));   // thêm dòng này
 
 // ---------- Helpers ----------
 
